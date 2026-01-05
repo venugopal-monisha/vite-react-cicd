@@ -18,7 +18,7 @@ function App() {
 
   return (
     <div className="container">
-      <h2>Student Login</h2>
+      <h1>Student Login</h1>
 
       <form onSubmit={handleLogin}>
         <input
